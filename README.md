@@ -84,6 +84,7 @@ HTML parsing and data extraction libraries.
 |------|----------|-------------|
 | [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/) | Python | HTML/XML parsing |
 | [Cheerio](https://cheerio.js.org) | JavaScript | Fast jQuery-like HTML parsing |
+| [FolioSift](https://github.com/TeamNinja999/FolioSift) | Python | Extract main text from static HTML with zero runtime dependencies |
 | [jsdom](https://github.com/jsdom/jsdom) | JavaScript | DOM implementation for Node.js |
 | [lxml](https://lxml.de) | Python | High-performance XML/HTML processing |
 | [Parsel](https://github.com/scrapy/parsel) | Python | XPath/CSS selector extraction |
