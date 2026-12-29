@@ -128,6 +128,7 @@ Helper libraries for common scraping tasks.
 |------|----------|-------------|
 | [fake-useragent](https://github.com/fake-useragent/fake-useragent) | Python | Random User-Agent generator |
 | [protego](https://github.com/scrapy/protego) | Python | Pure-Python robots.txt parser |
+| [Proxy Format Converter](https://github.com/Noktaip/proxy-format-converter) | Python | Converts authenticated HTTP(S) and SOCKS5 proxy lists offline |
 | [robots-parser](https://github.com/samclarke/robots-parser) | JavaScript | robots.txt parser for Node.js |
 | [user-agents](https://github.com/intoli/user-agents) | JavaScript | Comprehensive User-Agent generator |
 
