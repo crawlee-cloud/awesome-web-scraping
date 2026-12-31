@@ -153,6 +153,7 @@ Learning resources for web scraping.
 - [Apify Academy](https://docs.apify.com/academy) — Free web scraping course
 - [Crawlee Docs](https://crawlee.dev/docs) — Official Crawlee documentation
 - [ScrapingBee Blog](https://www.scrapingbee.com/blog/) — Practical guides
+- [nodriver vs Playwright in 2026](https://versatilesparks.qzz.io/blog/nodriver-vs-playwright/) — Free comparison of the same scraper built with each Python library
 
 ---
 
